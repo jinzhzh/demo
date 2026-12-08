@@ -1,0 +1,10 @@
+name: CI
+on:
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "1208 harness test job started"
+      - run: sleep 5
+      - run: echo "1208 harness test job done"
