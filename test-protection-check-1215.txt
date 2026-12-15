@@ -1,3 +1,0 @@
-Harness Test File
-Created: 2026-12-08
-This is a test document for Dropbox upload verification.
